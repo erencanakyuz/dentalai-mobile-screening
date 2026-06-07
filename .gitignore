@@ -1,0 +1,119 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+.env
+.env.*
+pip-wheel-metadata/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ML checkpoints and model exports
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.tflite
+*.h5
+*.safetensors
+
+# Shipped mobile demo model
+!mobile_app/assets/
+!mobile_app/assets/models/
+!mobile_app/assets/models/dentalai_mobilenetv3_unet_fp16.tflite
+!mobile_app/assets/models/e05_ultra_large_unet_512_focal_tversky_fp16_frozen.tflite
+
+# Flutter / Dart / Android generated outputs
+**/.dart_tool/
+**/.flutter-plugins-dependencies
+**/.pub-cache/
+**/.pub/
+**/build/
+**/coverage/
+*.apk
+*.aab
+app.*.symbols
+app.*.map.json
+mobile_app/android/app/debug/
+mobile_app/android/app/profile/
+mobile_app/android/app/release/
+mobile_app/**/local.properties
+mobile_app/**/key.properties
+mobile_app/**/*.keystore
+mobile_app/**/*.jks
+
+# Local datasets and generated masks
+Datasets/*
+!Datasets/DATASET_INDEX.md
+!Datasets/DATASET_QC_REPORT.md
+!Datasets/DENTALAI_DEEP_INSPECTION.md
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+
+# Desktop app generated files
+desktop_app/outputs/*
+!desktop_app/outputs/README.md
+desktop_app/build/
+desktop_app/dist/
+desktop_app/*.spec
+
+# Local virtual environment inside desktop app
+desktop_app/.venv/
+
+# Test/demo generated media at repository root
+test*_dataset.jpg
+test*_external.jpg
+test*_overlay.png
+test*_mask.png
+test*_side_by_side.png
+test*_groundtruth_overlay.png
+mobile_test_pack/
+
+# Research PDFs and personal/local documents
+Articles/*.pdf
+ImportantDocuments/
+ReferenceProject/*.pdf
+ReferenceProject/*.txt
+ReferenceProject/pdf_extracted/
+ExampleGrads/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+.vs/
+.playwright-mcp/
+node_modules/
+
+# Logs and temporary files
+*.log
+mobile_app/run_logs/
+*.tmp
+*.temp
+tmp/
+temp/
+
+ReportLatex/ReferenceResearch.md
+ReportLatex/Modify.md
+ReportLatex/humanPass.md
+
+# Local ad-hoc captures, meeting notes, and report render scratch
+/photo_*.jpg
+/presentation/Notes_*.pdf
+/ReportLatex/_workflow_check/
+/ReportLatex/_diagram_pages_check*/
+/ReportLatex/_results_pages_check*/
+/ReportLatex/_tmp*
+/ReportLatex/figures/report_assets/app_main_current.jpg

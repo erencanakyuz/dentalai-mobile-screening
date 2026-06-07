@@ -1,0 +1,22 @@
+{
+  "run_id": "20260513_200226",
+  "checkpoint": "nvidia/mit-b2",
+  "img_size": 512,
+  "epochs": 25,
+  "loss": "cross_entropy_plus_dice",
+  "lr": 5e-05,
+  "use_train_augmentation": false,
+  "selected_threshold": 0.25,
+  "dataset": "DentalAI",
+  "target_definition": "Caries + Cavity + Crack -> suspicious; Tooth + Background -> non-suspicious",
+  "test_dice_all": 0.21927648453769352,
+  "test_iou_all": 0.16697921712543826,
+  "test_dice_positive_only": 0.3774175843516923,
+  "test_iou_positive_only": 0.27836972940423915,
+  "test_positive_hit_rate_iou_threshold": 0.7878787878787878,
+  "test_missed_positive_rate": 0.21212121212121213,
+  "test_no_overlap_positive_rate": 0.12121212121212122,
+  "test_negative_false_positive_rate": 0.4661016949152542,
+  "test_rank_score": 0.338742699914096,
+  "test_threshold": 0.25
+}
